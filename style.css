@@ -301,3 +301,12 @@ position:fixed; top:70px; right:0; width:250px; border-left:1px solid var(--bord
 .about-stats { flex-direction:column; }
 .image-container { width:260px; height:260px; }
 }
+/* ─── Experience ↔ Education gap fix ─── */
+#experience { padding-bottom: 1.5rem; }
+#education  { padding-top: 1.5rem; }
+
+/* Last card ke neeche ka extra margin hatao */
+.timeline-item:last-child { margin-bottom: 0; }
+
+/* Education heading aur card ke beech ka gap bhi thoda kam */
+#education .section-header { margin-bottom: 2.5rem; }
